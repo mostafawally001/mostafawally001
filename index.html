@@ -912,12 +912,12 @@ async function sndStart(){
   if(AC){ SND.ctx=SND.ctx||new AC(); SND.master=SND.ctx.createGain(); SND.master.gain.value=SND.on?1:0; SND.master.connect(SND.ctx.destination);
     SND.musicGain=SND.ctx.createGain(); SND.musicGain.gain.value=0; SND.musicGain.connect(SND.master); }
   try{
-    const buf=await (await fetch("music.mp3")).arrayBuffer();
+    const buf=await (await fetch("music2.mp3")).arrayBuffer();
     const audio=await SND.ctx.decodeAudioData(buf);
     const src=SND.ctx.createBufferSource(); src.buffer=audio; src.loop=true; src.connect(SND.musicGain); src.start();
     SND.music=src;
   }catch(e){   // fallback: plain audio element
-    const a=new Audio("music.mp3"); a.loop=true; a.volume=0; SND.el=a; a.play().catch(()=>{});
+    const a=new Audio("music2.mp3"); a.loop=true; a.volume=0; SND.el=a; a.play().catch(()=>{});
   }
   fadeMusic(SND.on?0.32:0, 2.5); sndUI();
 }
