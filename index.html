@@ -96,7 +96,7 @@ header.nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:50;padding-b
 html[dir="ltr"] body{direction:ltr}
 html[dir="ltr"] .role,html[dir="ltr"] .xp .yr,html[dir="ltr"] .xp .job,html[dir="ltr"] .social span{text-align:left}
 html[dir="ltr"] .skills{justify-content:flex-start}
-html[dir="ltr"] .hero h1{letter-spacing:-.02em;font-size:clamp(44px,7.4vw,98px)}
+html[dir="ltr"] .hero h1{letter-spacing:-.02em;font-size:clamp(40px,5.4vw,78px)}
 html[dir="ltr"] .tabs button{direction:ltr}
 html[dir="ltr"] .tag.t1{left:auto;right:2%}
 html[dir="ltr"] .tag.t2{right:auto;left:0}
@@ -243,6 +243,22 @@ html.cur-play .cur-ring::after{content:"PLAY"}
 @media (max-width:1100px){.navsoc a{width:30px;height:30px}.navsoc svg{width:15px;height:15px}}
 @media (max-width:1200px){.brand small{display:none}}
 @media (max-width:560px){.navsoc{gap:0}.navsoc a{width:26px;height:26px}.navsoc svg{width:14px;height:14px}.nav-in{gap:6px}.brand span[data-en]{display:none}.snd{width:32px}.lang{padding:7px 10px}}
+
+
+/* hero headline: animated glow glass in brand colors */
+.hero h1.gglass span{width:fit-content;max-width:100%;padding-block:.32em .14em;margin-block:-.26em 0;color:transparent;-webkit-text-fill-color:transparent;
+  background-image:linear-gradient(105deg,transparent 38%,rgba(255,255,255,.9) 47%,rgba(255,255,255,.15) 53%,transparent 62%),
+    linear-gradient(120deg,#f4f0ff 0%,#c9b6ff 22%,#8b5cf6 44%,#d4c2ff 62%,#f4f0ff 84%,#f4f0ff 100%);
+  background-size:250% 100%,300% 100%;background-repeat:no-repeat,repeat;
+  -webkit-background-clip:text;background-clip:text;
+  filter:drop-shadow(0 0 18px rgba(139,92,246,.45)) drop-shadow(0 2px 1px rgba(255,255,255,.12));
+  animation:gMove 8s linear infinite,gGlow 4s ease-in-out infinite;text-shadow:none}
+.hero h1.gglass .l2{background-image:linear-gradient(105deg,transparent 38%,rgba(255,255,255,.95) 47%,rgba(255,255,255,.2) 53%,transparent 62%),
+    linear-gradient(120deg,#b69cff 0%,#8b5cf6 25%,#6d28d9 45%,#a855f7 65%,#e9d5ff 84%,#b69cff 100%);
+  animation-delay:-3s,-2s}
+@keyframes gMove{0%{background-position:160% 0,0% 0}45%{background-position:-60% 0,-67.5% 0}100%{background-position:-60% 0,-150% 0}}
+@keyframes gGlow{0%,100%{filter:drop-shadow(0 0 14px rgba(139,92,246,.35)) drop-shadow(0 2px 1px rgba(255,255,255,.12))}50%{filter:drop-shadow(0 0 30px rgba(168,85,247,.7)) drop-shadow(0 2px 1px rgba(255,255,255,.18))}}
+@media (prefers-reduced-motion:reduce){.hero h1.gglass span{animation:none}}
 
 /* sections */
 section{padding-block:72px;scroll-margin-top:90px}
@@ -454,7 +470,7 @@ footer{padding-block:36px 90px;color:var(--muted);font-size:13px;text-align:cent
   <section class="hero" id="home">
     <div class="hero-copy">
       <div class="eyebrow">Creative Art Director</div>
-      <h1 data-en="&lt;span&gt;Content that stops&lt;/span&gt;&lt;span class=&quot;l2&quot;&gt;the scroll.&lt;/span&gt;"><span>محتوى يوقّف</span><span class="l2">السكـــرول.</span></h1>
+      <h1 class="gglass" data-en="&lt;span&gt;Design speaks.&lt;/span&gt;&lt;span class=&quot;l2&quot;&gt;Motion captivates.&lt;/span&gt;"><span>تصميم يتكلّم</span><span class="l2">وحركة تُبهر.</span></h1>
       <div class="who" data-en="&lt;b&gt;Mostafa Wally&lt;/b&gt;&lt;span&gt;Senior Video Editor · Motion Graphics · 3D · Social Media&lt;/span&gt;"><b>مصطفى والي</b><span>مونتير أول · موشن جرافيك · 3D · سوشيال ميديا</span></div>
       <p class="lede" data-en="I create ads, short-form videos, 3D animation and social media design for brands in Saudi Arabia, Iraq and Oman.">بعمل إعلانات وفيديوهات قصيرة وأنيميشن 3D وتصميمات سوشيال ميديا لبراندات في السعودية والعراق وعُمان.</p>
       <div class="cta">
