@@ -308,10 +308,11 @@ html[dir="ltr"] .hx-play{padding:7px 7px 7px 22px;flex-direction:row-reverse}
 .hx-play:hover{border-color:var(--violet-hi)}
 .btn.light{background:#fff;color:#0b0814}
 .btn.light:hover{transform:translateY(-2px)}
-.mstrip{position:relative;margin-inline:calc(50% - 50vw);overflow:hidden;padding-block:26px}
-.mstrip-in{display:flex;width:max-content;background:var(--violet);transform:rotate(-2deg) scale(1.04);direction:ltr;font-family:"Space Grotesk",var(--f-body);font-weight:700;font-size:clamp(20px,2.4vw,32px);letter-spacing:.06em;color:#0a0614;padding-block:14px;animation:mslide 38s linear infinite}
-.mstrip-in span{white-space:nowrap}
-@keyframes mslide{to{transform:rotate(-2deg) scale(1.04) translateX(-50%)}}
+.mstrip{position:relative;margin-inline:calc(50% - 50vw);overflow:hidden;padding-block:30px;direction:ltr}
+.mstrip-in{width:106%;margin-left:-3%;background:var(--violet);transform:rotate(-2deg);overflow:hidden;padding-block:14px;box-shadow:0 10px 40px -10px rgba(139,92,246,.6)}
+.mstrip-track{display:flex;width:max-content;animation:mslide 40s linear infinite;will-change:transform}
+.mstrip-track span{white-space:nowrap;padding-right:.35em;font-family:"Space Grotesk",var(--f-body);font-weight:700;font-size:clamp(20px,2.4vw,32px);letter-spacing:.06em;color:#0a0614;line-height:1.2}
+@keyframes mslide{from{transform:translateX(0)}to{transform:translateX(-50%)}}
 .trust{display:flex;flex-wrap:wrap;align-items:center;gap:12px 32px;padding:20px 0;border-block:1px solid var(--line);font-family:var(--f-display);font-size:20px;color:#9d90bd;margin-bottom:56px}
 .trust .lbl{font-family:var(--f-body);font-size:13px;color:var(--muted)}
 .svc-head{display:flex;justify-content:space-between;align-items:baseline;gap:16px;flex-wrap:wrap;margin-bottom:24px}
@@ -571,7 +572,7 @@ footer{padding-block:36px 90px;color:var(--muted);font-size:13px;text-align:cent
     <a class="poster" id="hxReel" data-id="mw-products-reel" href="vid/mw-products-reel-full.mp4" hidden tabindex="-1" aria-hidden="true"></a>
   </section>
 
-  <div class="mstrip" aria-hidden="true"><div class="mstrip-in"><span>MOTION ✦ 3D · CGI ✦ AI ADS ✦ SOCIAL ✦ SHOWREEL 2026 ✦ MOTION ✦ 3D · CGI ✦ AI ADS ✦ SOCIAL ✦ SHOWREEL 2026 ✦&nbsp;</span><span>MOTION ✦ 3D · CGI ✦ AI ADS ✦ SOCIAL ✦ SHOWREEL 2026 ✦ MOTION ✦ 3D · CGI ✦ AI ADS ✦ SOCIAL ✦ SHOWREEL 2026 ✦&nbsp;</span></div></div>
+  <div class="mstrip" aria-hidden="true"><div class="mstrip-in"><div class="mstrip-track"><span>MOTION ✦ 3D · CGI ✦ AI ADS ✦ SOCIAL ✦ SHOWREEL 2026 ✦ MOTION ✦ 3D · CGI ✦ AI ADS ✦ SOCIAL ✦ SHOWREEL 2026 ✦ MOTION ✦ 3D · CGI ✦ AI ADS ✦ SOCIAL ✦ SHOWREEL 2026 ✦ </span><span>MOTION ✦ 3D · CGI ✦ AI ADS ✦ SOCIAL ✦ SHOWREEL 2026 ✦ MOTION ✦ 3D · CGI ✦ AI ADS ✦ SOCIAL ✦ SHOWREEL 2026 ✦ MOTION ✦ 3D · CGI ✦ AI ADS ✦ SOCIAL ✦ SHOWREEL 2026 ✦ </span></div></div></div>
 
   <section id="services">
     <div class="trust reveal"><span class="lbl" data-en="Trusted by">وثقوا فينا</span><span>Healthy Cola</span><span>Shoppingate</span><span>Al Ahly Sabbour</span><span>Chevrolet</span><span>Al Watania</span><span>Troya</span><span>Big Chips</span><span>Dasani</span></div>
