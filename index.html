@@ -19,7 +19,7 @@
 <meta name="twitter:image" content="https://www.mostafawallystudio.com/img/og.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Reem+Kufi:wght@500;700&family=Readex+Pro:wght@300;400;600&family=JetBrains+Mono:wght@400;600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Reem+Kufi:wght@500;700&family=Readex+Pro:wght@300;400;600&family=JetBrains+Mono:wght@400;600&family=Space+Grotesk:wght@500;700&display=swap">
 <style>
 /* Layout: one dark stage; sections scroll like clips on an editing timeline, with a playhead tracking progress at the bottom. */
 :root{
@@ -283,6 +283,73 @@ html.cur-play .cur-ring::after{content:"PLAY"}
 footer .fmark{display:block;width:46px;height:36px;margin:0 auto 12px;opacity:.9}
 @media (prefers-reduced-motion:reduce){.mark{animation:none}}
 
+
+/* ===== redesign E ===== */
+.navcta{flex:none;padding:9px 18px;border-radius:999px;background:var(--violet);color:#fff;font-weight:600;font-size:14px;white-space:nowrap;box-shadow:0 8px 24px -8px rgba(139,92,246,.9)}
+.navcta:hover{background:#9d74ff}
+@media (max-width:1180px){.navcta{display:none}}
+.hx{position:relative;min-height:min(88vh,820px);min-height:min(88svh,820px);display:flex;align-items:flex-end;padding-block:120px 56px}
+.hx-bg{position:absolute;top:-90px;bottom:0;inset-inline:calc(50% - 50vw);overflow:hidden;z-index:-1}
+.hx-bg img{width:100%;height:100%;object-fit:cover;object-position:center 18%}
+.hx-bg::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(11,8,20,.55) 0%,rgba(11,8,20,.05) 26%,rgba(11,8,20,.35) 52%,rgba(11,8,20,.92) 80%,var(--ink) 100%),linear-gradient(270deg,rgba(11,8,20,.6),transparent 60%)}
+html[dir="ltr"] .hx-bg::after{background:linear-gradient(180deg,rgba(11,8,20,.55) 0%,rgba(11,8,20,.05) 26%,rgba(11,8,20,.35) 52%,rgba(11,8,20,.92) 80%,var(--ink) 100%),linear-gradient(90deg,rgba(11,8,20,.6),transparent 60%)}
+.hx-in{display:flex;flex-direction:column;align-items:flex-start;gap:18px;max-width:100%}
+.hx-eyebrow{font-family:var(--f-mono);font-size:12px;letter-spacing:.25em;color:#cdb8ff;direction:ltr}
+.hx-name{display:flex;flex-direction:column;direction:ltr;align-items:flex-end;font-family:"Space Grotesk",var(--f-body);font-weight:700;font-size:clamp(52px,9.6vw,132px);line-height:.88;letter-spacing:-.03em;color:#fff;text-shadow:0 10px 40px rgba(0,0,0,.45)}
+html[dir="ltr"] .hx-name{align-items:flex-start}
+.hx-name .o{font-weight:500;color:transparent;-webkit-text-stroke:2px #b69cff;text-shadow:none}
+.hx-line{margin:6px 0 0;font-family:var(--f-display);font-size:clamp(22px,2.6vw,34px);line-height:1.45}
+.hx-line span{color:var(--violet-hi)}
+.hx-cta{display:flex;flex-wrap:wrap;gap:12px}
+.hx-play{display:inline-flex;align-items:center;gap:12px;padding:7px 22px 7px 7px;border-radius:999px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.3);color:#fff;font:600 15px var(--f-body);cursor:pointer;backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+html[dir="ltr"] .hx-play{padding:7px 7px 7px 22px;flex-direction:row-reverse}
+.hx-play .dot{width:42px;height:42px;border-radius:50%;background:var(--violet);display:grid;place-items:center;box-shadow:0 0 28px rgba(139,92,246,.85)}
+.hx-play .dot svg{width:15px;height:15px}
+.hx-play:hover{border-color:var(--violet-hi)}
+.btn.light{background:#fff;color:#0b0814}
+.btn.light:hover{transform:translateY(-2px)}
+.mstrip{position:relative;margin-inline:calc(50% - 50vw);overflow:hidden;padding-block:26px}
+.mstrip-in{display:flex;width:max-content;background:var(--violet);transform:rotate(-2deg) scale(1.04);direction:ltr;font-family:"Space Grotesk",var(--f-body);font-weight:700;font-size:clamp(20px,2.4vw,32px);letter-spacing:.06em;color:#0a0614;padding-block:14px;animation:mslide 38s linear infinite}
+.mstrip-in span{white-space:nowrap}
+@keyframes mslide{to{transform:rotate(-2deg) scale(1.04) translateX(-50%)}}
+.trust{display:flex;flex-wrap:wrap;align-items:center;gap:12px 32px;padding:20px 0;border-block:1px solid var(--line);font-family:var(--f-display);font-size:20px;color:#9d90bd;margin-bottom:56px}
+.trust .lbl{font-family:var(--f-body);font-size:13px;color:var(--muted)}
+.svc-head{display:flex;justify-content:space-between;align-items:baseline;gap:16px;flex-wrap:wrap;margin-bottom:24px}
+.svc-head h2{margin:0;font-family:var(--f-display);font-size:clamp(32px,4.4vw,46px)}
+.svc-head .tc{direction:ltr}
+.svc{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.svc-c{padding:24px;border-radius:20px;background:rgba(255,255,255,.035);border:1px solid var(--line);display:flex;flex-direction:column;gap:10px;transition:border-color .3s,transform .3s}
+.svc-c:hover{border-color:var(--violet);transform:translateY(-4px)}
+.svc-c .n{font-family:var(--f-mono);color:var(--violet-hi);font-size:13px}
+.svc-c b{font-size:20px}
+.svc-c p{margin:0;color:var(--muted);font-size:15px;line-height:1.7}
+.wk-filters{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}
+.wk-filters.sub{margin-bottom:26px}
+.wk-filters button{font:500 15px var(--f-body);padding:9px 18px;border-radius:999px;border:1px solid var(--line);background:transparent;color:var(--text);cursor:pointer;transition:.2s}
+.wk-filters.sub button{font-size:13px;padding:6px 14px;color:var(--muted)}
+.wk-filters button small{font-family:var(--f-mono);font-size:11px;opacity:.6;margin-inline-start:6px}
+.wk-filters button:hover{border-color:var(--violet)}
+.wk-filters button[aria-pressed="true"]{background:var(--violet);border-color:var(--violet);color:#fff}
+.wk-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
+.wk{display:flex;flex-direction:column;gap:10px;min-width:0}
+.wk-box{position:relative;aspect-ratio:4/5;border-radius:14px;overflow:hidden;background:var(--panel);border:1px solid var(--line);transition:border-color .3s,box-shadow .3s}
+.wk:hover .wk-box{border-color:var(--violet);box-shadow:0 24px 50px -20px rgba(139,92,246,.6)}
+.wk-box .poster{position:absolute;inset:0;border:0;border-radius:0;box-shadow:none}
+.wk-box .poster img{transition:transform .5s}
+.wk:hover .wk-box .poster img{transform:scale(1.04)}
+.wk-sm{position:absolute;inset:0;width:100%;border:0;padding:0;cursor:pointer;background-color:var(--panel);background-repeat:no-repeat;background-size:auto 300%;transition:transform .5s}
+.wk:hover .wk-sm{transform:scale(1.04)}
+.wk-meta{display:flex;justify-content:space-between;align-items:baseline;gap:8px;font-size:15px}
+.wk-meta b{font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.wk-meta small{font-family:var(--f-mono);font-size:11px;color:var(--muted);flex:none;letter-spacing:.06em}
+.wk-more{display:flex;justify-content:center;margin-top:30px}
+.ctaband{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap;border-top:1px solid var(--line);padding-block:40px}
+.ctaband span{font-family:var(--f-display);font-size:clamp(24px,3vw,32px)}
+@media (max-width:900px){.svc,.wk-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.wk-grid{gap:14px}.hx{padding-top:110px}}
+@media (max-width:700px){.hx-bg img{object-position:78% 18%}}
+@media (max-width:520px){.svc{grid-template-columns:1fr}.hx-name{font-size:clamp(44px,15vw,64px)}.trust{font-size:16px;gap:8px 20px}}
+@media (prefers-reduced-motion:reduce){.mstrip-in{animation:none}}
+
 /* sections */
 section{padding-block:72px;scroll-margin-top:90px}
 .sec-head{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap;margin-bottom:34px}
@@ -475,42 +542,58 @@ footer{padding-block:36px 90px;color:var(--muted);font-size:13px;text-align:cent
       <a class="brand" href="#home" aria-label="Mostafa Wally Studio"><span class="mark" aria-hidden="true"></span><span data-en="Mostafa Wally">مصطفى والي</span> <small>CREATIVE STUDIO</small></a>
       <div class="links">
         <a href="#home" class="on" data-en="Home">الرئيسية</a>
-        <a href="#video" data-en="Video">فيديو</a>
-        <a href="#reel" data-en="Reel">الريل</a>
-        <a href="#social" data-en="Social">سوشيال</a>
+        <a href="#work" data-en="Work">الأعمال</a>
+        <a href="#services" data-en="Services">الخدمات</a>
+        <a href="#clients" data-en="Clients">العملاء</a>
         <a href="#about" data-en="About">من أنا</a>
-        <a href="#clients" data-en="Clients">عملائي</a>
         <a href="#contact" data-en="Contact">تواصل</a>
       </div>
       <div class="navsoc"><a href="https://wa.me/201114596281" target="_blank" rel="noopener" aria-label="WhatsApp" title="WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 00-8.6 15.1L2 22l5-1.3A10 10 0 1012 2zm0 18.2a8.2 8.2 0 01-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1112 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.6.8-.8 1-.3.2-.5.1a6.7 6.7 0 01-3.3-2.9c-.2-.4.2-.4.7-1.3a.5.5 0 000-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 00-.7.3 3 3 0 00-.9 2.2 5.2 5.2 0 001.1 2.7 11.8 11.8 0 004.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 001.7-1.2 2.2 2.2 0 00.2-1.2c-.1-.1-.3-.2-.5-.3z"/></svg></a><a href="https://www.behance.net/mostafawallystudio" target="_blank" rel="noopener" aria-label="Behance" title="Behance"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8.2 11.3c.8-.4 1.3-1.1 1.3-2.1C9.5 7 7.9 6 5.8 6H1v12h5c2.2 0 4.2-1 4.2-3.5 0-1.5-.7-2.7-2-3.2zM3.3 8h2.1c.8 0 1.6.2 1.6 1.2 0 .9-.6 1.2-1.4 1.2H3.3zm2.4 8H3.3v-3.2h2.4c1 0 1.7.4 1.7 1.6s-.8 1.6-1.7 1.6zM15 7h5v1.3h-5zm2.5 2.2c-2.6 0-4.3 1.9-4.3 4.4 0 2.6 1.6 4.4 4.3 4.4 2 0 3.3-.9 4-2.8h-2.1c-.2.7-1.1 1.1-1.8 1.1-1.3 0-2-.8-2-2h6c.2-2.6-1.2-5.1-4.1-5.1zm-1.9 3.5c.1-1 .8-1.7 1.8-1.7 1.1 0 1.6.7 1.7 1.7z"/></svg></a><a href="https://www.linkedin.com/in/mostafawally/" target="_blank" rel="noopener" aria-label="LinkedIn" title="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 11-.02 5 2.5 2.5 0 01.02-5zM3 9h4v12H3zm7 0h3.8v1.7h.1c.5-1 1.8-2 3.8-2 4 0 4.8 2.6 4.8 6V21h-4v-5.6c0-1.3 0-3-1.9-3s-2.1 1.4-2.1 2.9V21h-4z"/></svg></a><a href="https://www.instagram.com/mostafawallystudio/" target="_blank" rel="noopener" aria-label="Instagram" title="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg></a></div>
       <button class="snd" id="snd" type="button" aria-label="تشغيل الموسيقى" data-en-aria="Play music"><span class="eq"><i></i><i></i><i></i><i></i></span></button>
       <button class="lang" id="lang" type="button" aria-label="Switch to English">EN</button>
+      <a class="navcta" href="https://wa.me/201114596281" target="_blank" rel="noopener" data-en="Book a call">احجز مكالمة</a>
     </nav>
   </div>
 </header>
 
 <main class="wrap">
 
-  <section class="hero" id="home">
-    <div class="hero-copy">
-      <div class="eyebrow">Creative Art Director</div>
-      <h1 class="gglass" data-en="&lt;span&gt;Design speaks.&lt;/span&gt;&lt;span class=&quot;l2&quot;&gt;Motion captivates.&lt;/span&gt;"><span>تصميم يتكلّم</span><span class="l2">وحركه تُبهر.</span></h1>
-      <div class="who" data-en="&lt;b&gt;Mostafa Wally&lt;/b&gt;&lt;span&gt;Creative Art Director · Motion Graphics · 3D · Social Media&lt;/span&gt;"><b>مصطفى والي</b><span>مدير فني إبداعي · موشن جرافيك · 3D · سوشيال ميديا</span></div>
-      <p class="lede" data-en="I create ads, short-form videos, 3D animation and social media design for brands in Saudi Arabia, Iraq and Oman.">بعمل إعلانات وفيديوهات قصيرة وأنيميشن 3D وتصميمات سوشيال ميديا لبراندات في السعودية والعراق وعُمان.</p>
-      <div class="cta">
-        <a class="btn primary" href="#video"><span data-en="See my work">شوف أعمالي</span>
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></a>
-        <a class="btn ghost" href="#contact" data-en="Let’s talk">كلّمني</a>
+  <section class="hx" id="home">
+    <div class="hx-bg" aria-hidden="true"><img src="img/hero-bg.webp" alt=""></div>
+    <div class="hx-in">
+      <div class="hx-eyebrow">CREATIVE STUDIO · EST. 2026</div>
+      <div class="hx-name" aria-label="Mostafa Wally Studio"><span>MOSTAFA</span><span>WALLY</span><span class="o">STUDIO</span></div>
+      <p class="hx-line" data-en="From your product photo to a full ad.&lt;br&gt;&lt;span&gt;Motion, 3D and AI.&lt;/span&gt;">من صورة منتجك لإعلان كامل.<br><span>موشن، 3D، وذكاء اصطناعي.</span></p>
+      <div class="hx-cta">
+        <button class="hx-play" id="hxPlay" type="button"><span class="dot"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4l13 8-13 8z" fill="#fff"/></svg></span><span data-en="Play Showreel 2026">شغّل الشوريل 2026</span></button>
+        <a class="btn light" href="#work" data-en="See the work">شوف الشغل</a>
       </div>
     </div>
-    <div class="avatar">
-      <img src="img/avatar.webp" alt="أفاتار مصطفى والي">
-      <div class="tag glass t1"><b>●</b> REC 00:09:00:00</div>
-      <div class="tag glass t2">Premiere · After Effects · 3D</div>
+    <a class="poster" id="hxReel" data-id="mw-products-reel" href="vid/mw-products-reel-full.mp4" hidden tabindex="-1" aria-hidden="true"></a>
+  </section>
+
+  <div class="mstrip" aria-hidden="true"><div class="mstrip-in"><span>MOTION ✦ 3D · CGI ✦ AI ADS ✦ SOCIAL ✦ SHOWREEL 2026 ✦ MOTION ✦ 3D · CGI ✦ AI ADS ✦ SOCIAL ✦ SHOWREEL 2026 ✦&nbsp;</span><span>MOTION ✦ 3D · CGI ✦ AI ADS ✦ SOCIAL ✦ SHOWREEL 2026 ✦ MOTION ✦ 3D · CGI ✦ AI ADS ✦ SOCIAL ✦ SHOWREEL 2026 ✦&nbsp;</span></div></div>
+
+  <section id="services">
+    <div class="trust reveal"><span class="lbl" data-en="Trusted by">وثقوا فينا</span><span>Healthy Cola</span><span>Shoppingate</span><span>Al Ahly Sabbour</span><span>Chevrolet</span><span>Al Watania</span><span>Troya</span><span>Big Chips</span><span>Dasani</span></div>
+    <div class="svc-head reveal"><h2 data-en="What we do">بنعمل إيه</h2><span class="tc">141+ VIDEOS · 797+ DESIGNS · 9 YEARS</span></div>
+    <div class="svc reveal">
+      <div class="svc-c"><span class="n">01</span><b data-en="3D &amp; CGI ads">إعلانات 3D وCGI</b><p data-en="Your product in cinematic scenes, no shoot needed.">منتجك في مشاهد سينمائية بدون تصوير.</p></div>
+      <div class="svc-c"><span class="n">02</span><b data-en="AI-powered ads">إعلانات بالذكاء الاصطناعي</b><p data-en="From a product photo to a full ad in days.">من صورة المنتج لإعلان كامل في أيام.</p></div>
+      <div class="svc-c"><span class="n">03</span><b data-en="Motion graphics &amp; editing">موشن جرافيك ومونتاج</b><p data-en="Reels and short ads with a rhythm that hooks.">ريلز وإعلانات قصيرة بإيقاع يشدّ.</p></div>
+      <div class="svc-c"><span class="n">04</span><b data-en="Social media">سوشيال ميديا</b><p data-en="Monthly campaigns that stay on brand.">حملات شهرية متناسقة مع هوية البراند.</p></div>
     </div>
   </section>
 
-  <section id="video">
+  <section id="work">
+    <div class="svc-head reveal"><h2 data-en="The work">الأعمال</h2><span class="tc" id="wkCount"></span></div>
+    <div class="wk-filters" id="wkType" role="group" aria-label="نوع الشغل" data-en-aria="Type of work"></div>
+    <div class="wk-filters sub" id="wkClient" role="group" aria-label="العميل" data-en-aria="Client"></div>
+    <div class="wk-grid" id="wkGrid"></div>
+    <div class="wk-more"><button class="btn ghost" id="wkMore" type="button" data-en="Show more">عرض المزيد</button></div>
+  </section>
+
+  <section id="video" style="display:none">
     <div class="sec-head reveal">
       <div>
         <h2 data-en="Video &amp; Motion">فيديو وموشن</h2>
@@ -527,7 +610,7 @@ footer{padding-block:36px 90px;color:var(--muted);font-size:13px;text-align:cent
     </div>
   </section>
 
-  <section id="reel">
+  <section id="reel" style="display:none">
     <div class="sec-head reveal">
       <div>
         <h2 data-en="The Reel">الريل</h2>
@@ -539,7 +622,7 @@ footer{padding-block:36px 90px;color:var(--muted);font-size:13px;text-align:cent
     <div class="marquee rev reveal"><div class="track" id="reeltrack2"></div></div>
   </section>
 
-  <section id="social">
+  <section id="social" style="display:none">
     <div class="sec-head reveal">
       <div>
         <h2 data-en="Social Media">سوشيال ميديا</h2>
@@ -630,6 +713,11 @@ footer{padding-block:36px 90px;color:var(--muted);font-size:13px;text-align:cent
           <div><b>Instagram</b><span>@mostafawallystudio</span></div></a>
       </div>
     </div>
+  </section>
+
+  <section class="ctaband reveal">
+    <span data-en="Got a product? We’ll make it the hero.">عندك منتج؟ نعمله البطل.</span>
+    <a class="btn primary" href="https://wa.me/201114596281" target="_blank" rel="noopener" data-en="Start your project">ابدأ مشروعك</a>
   </section>
 </main>
 
@@ -1089,5 +1177,53 @@ document.getElementById("lang").addEventListener("click",()=>applyLang(LANG==="a
 </script>
 
 
+
+<script>
+/* ===== redesign E: work grid ===== */
+(function(){
+  const typeEl=document.getElementById("wkType"), cliEl=document.getElementById("wkClient"), grid=document.getElementById("wkGrid"), more=document.getElementById("wkMore"), cnt=document.getElementById("wkCount");
+  const vids=Object.keys(VID).flatMap(g=>VID[g].map(([id,land])=>({k:"v",id,land,c:g})));
+  const socs=brands.flatMap(b=>posts[b].map(p=>({k:"s",p,c:b})));
+  const L=()=>LANG==="en";
+  const TYPES=[["all","الكل","All"],["v","فيديو وموشن","Video & motion"],["s","سوشيال ميديا","Social media"]];
+  let type="all", client="all", shown=16;
+  function pool(){
+    let list;
+    if(type==="v") list=vids; else if(type==="s") list=socs;
+    else { list=[]; const n=Math.max(vids.length,socs.length); for(let i=0;i<n;i++){ if(vids[i]) list.push(vids[i]); if(socs[i]) list.push(socs[i]); } }
+    return client==="all"?list:list.filter(x=>x.c===client);
+  }
+  function clients(){
+    const base= type==="v"?vids: type==="s"?socs: vids.concat(socs);
+    const m={}; base.forEach(x=>m[x.c]=(m[x.c]||0)+1); return Object.entries(m).map(([c,n])=>[c,c,n]);
+  }
+  function card(x,i){
+    if(x.k==="v") return `<div class="wk"><div class="wk-box">${vposter(x.id,x.land)}</div><div class="wk-meta"><b>${x.c}</b><small>VIDEO</small></div></div>`;
+    return `<div class="wk"><div class="wk-box"><button type="button" class="wk-sm" data-s="${i}" data-bg="sm/${x.p.f}.webp" style="background-position:50% ${x.p.j*50}%" aria-label="${x.c} — ${L()?"design":"تصميم"}"></button></div><div class="wk-meta"><b>${x.c}</b><small>SOCIAL</small></div></div>`;
+  }
+  let cur=[];
+  function render(){
+    cur=pool(); const vis=cur.slice(0,shown);
+    grid.innerHTML=vis.map(card).join("");
+    grid.querySelectorAll(".wk-sm").forEach(el=>lazyIO?lazyIO.observe(el):el.style.backgroundImage=`url(${el.dataset.bg})`);
+    grid.querySelectorAll("a.poster").forEach(a=>{ a.addEventListener("mouseenter",()=>playIn(a)); a.addEventListener("mouseleave",()=>stopIn(a)); });
+    more.hidden = shown>=cur.length;
+    cnt.textContent=`${vids.length} VIDEOS · ${socs.length} DESIGNS`;
+    typeEl.innerHTML=TYPES.map(([v,a,e])=>`<button type="button" data-t="${v}" aria-pressed="${v===type}">${L()?e:a}</button>`).join("");
+    cliEl.innerHTML=[["all",L()?"All clients":"كل العملاء",0],...clients()].map(([c,l,n])=>`<button type="button" data-c="${c}" aria-pressed="${c===client}">${l}${n?`<small>${n}</small>`:""}</button>`).join("");
+  }
+  typeEl.addEventListener("click",e=>{const b=e.target.closest("button"); if(!b) return; type=b.dataset.t; client="all"; shown=16; render();});
+  cliEl.addEventListener("click",e=>{const b=e.target.closest("button"); if(!b) return; client=b.dataset.c; shown=16; render();});
+  more.addEventListener("click",()=>{shown+=16; render();});
+  grid.addEventListener("click",e=>{
+    const b=e.target.closest(".wk-sm"); if(!b) return;
+    current=cur.filter(x=>x.k==="s").map(x=>x.p);
+    const p=cur[+b.dataset.s].p; lastFocus=b; showLb(current.indexOf(p)); lb.hidden=false; document.getElementById("lbx").focus();
+  });
+  document.getElementById("lang").addEventListener("click",()=>setTimeout(render,0));
+  document.getElementById("hxPlay").addEventListener("click",()=>document.getElementById("hxReel").click());
+  render();
+})();
+</script>
 </body>
 </html>
